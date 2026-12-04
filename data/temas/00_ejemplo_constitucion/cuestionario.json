@@ -1,0 +1,33 @@
+{
+  "tema": "Constitución Española de 1978",
+  "preguntas": [
+    {
+      "id": "CE-001",
+      "enunciado": "¿En qué fecha se ratificó en referéndum la Constitución Española?",
+      "opciones": ["6 de diciembre de 1978", "29 de diciembre de 1978", "31 de octubre de 1978", "27 de diciembre de 1978"],
+      "correcta": 0,
+      "explicacion": "Referéndum del 6/12/1978; sancionada el 27/12 y publicada en el BOE el 29/12."
+    },
+    {
+      "id": "CE-002",
+      "enunciado": "¿Cuántos artículos tiene la Constitución Española?",
+      "opciones": ["159", "169", "179", "189"],
+      "correcta": 1,
+      "explicacion": "169 artículos, además de disposiciones adicionales, transitorias, derogatoria y final."
+    },
+    {
+      "id": "CE-003",
+      "enunciado": "Según el art. 1.3 CE, la forma política del Estado español es:",
+      "opciones": ["La República parlamentaria", "La Monarquía absoluta", "La Monarquía parlamentaria", "El Estado federal"],
+      "correcta": 2,
+      "explicacion": "Art. 1.3: La forma política del Estado español es la Monarquía parlamentaria."
+    },
+    {
+      "id": "CE-004",
+      "enunciado": "¿En qué Título de la CE se regula la Corona?",
+      "opciones": ["Título I", "Título II", "Título III", "Título IV"],
+      "correcta": 1,
+      "explicacion": "Título II: De la Corona (arts. 56-65)."
+    }
+  ]
+}

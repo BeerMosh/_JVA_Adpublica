@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Adpublica</title>
+  <meta name="description" content="Temario, tests, audio y mapas mentales para oposiciones de la Administración Pública.">
+  <meta name="theme-color" content="#1f4e8c">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Adpublica">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="barra">
+    <a href="#/" class="marca" aria-label="Inicio">
+      <img src="icons/icon-192.png" alt="" width="28" height="28">
+      <span>Adpublica</span>
+    </a>
+    <button id="btn-instalar" class="btn btn-sec oculto" type="button">Instalar app</button>
+  </header>
+
+  <main id="app" tabindex="-1"><p class="cargando">Cargando…</p></main>
+
+  <nav class="nav-inferior" aria-label="Secciones">
+    <a href="#/" data-nav="inicio"><span aria-hidden="true">🏠</span>Temas</a>
+    <a href="#/repaso" data-nav="repaso"><span aria-hidden="true">🔁</span>Repaso</a>
+    <a href="#/estadisticas" data-nav="estadisticas"><span aria-hidden="true">📊</span>Progreso</a>
+    <a href="#/ajustes" data-nav="ajustes"><span aria-hidden="true">⚙️</span>Ajustes</a>
+  </nav>
+
+  <script src="vendor/marked.min.js"></script>
+  <script src="app.js" type="module"></script>
+</body>
+</html>
