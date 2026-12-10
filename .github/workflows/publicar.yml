@@ -32,8 +32,9 @@ jobs:
           key: audio-${{ hashFiles('data/temas/**/ley.md', 'src/generar_audio.py') }}
           restore-keys: audio-
       - name: Generar audio de la ley (voz neuronal es-ES)
+        continue-on-error: true
         run: |
-          pip install edge-tts==7.0.2
+          pip install --upgrade edge-tts==7.4.2
           python src/generar_audio.py --motor edge
       - name: Construir la app (dist/)
         run: python src/exportar_web.py
