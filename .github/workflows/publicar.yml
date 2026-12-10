@@ -25,6 +25,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Recuperar audios ya generados
+        uses: actions/cache@v4
+        with:
+          path: data/temas/*/audio
+          key: audio-${{ hashFiles('data/temas/**/ley.md', 'src/generar_audio.py') }}
+          restore-keys: audio-
+      - name: Generar audio de la ley (voz neuronal es-ES)
+        run: |
+          pip install edge-tts==7.0.2
+          python src/generar_audio.py --motor edge
       - name: Construir la app (dist/)
         run: python src/exportar_web.py
       - uses: actions/configure-pages@v5
