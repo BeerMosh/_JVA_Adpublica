@@ -2,7 +2,7 @@
 
 Uso (en el PC, una sola vez):  pip install edge-tts
 Después:                        python src\\generar_audio.py            (todos los temas)
-                                python src\\generar_audio.py 01_lcsp   (solo los temas que empiecen así)
+                                python src\\generar_audio.py 01_ley39  (solo los temas que empiecen así)
 
 Motores de voz, por orden de preferencia:
   1. OpenAI (la voz más natural). Se usa si existe la variable de entorno OPENAI_API_KEY.

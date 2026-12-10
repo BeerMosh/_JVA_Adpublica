@@ -1,0 +1,665 @@
+{
+ "tema": "Ley 39/2015 - Título IV: procedimiento administrativo común",
+ "preguntas": [
+  {
+   "id": "L39-T4-001",
+   "enunciado": "¿Qué artículos comprende el Título IV de la Ley 39/2015?",
+   "opciones": [
+    "Arts. 53 a 105",
+    "Arts. 53 a 126",
+    "Arts. 106 a 126",
+    "Arts. 1 a 52"
+   ],
+   "correcta": 0,
+   "explicacion": "El Título IV (procedimiento administrativo común) abarca los arts. 53 a 105, en siete capítulos."
+  },
+  {
+   "id": "L39-T4-002",
+   "enunciado": "Según el art. 53, ¿hasta qué momento puede el interesado formular alegaciones y aportar documentos?",
+   "opciones": [
+    "En cualquier fase anterior al trámite de audiencia",
+    "Solo en el plazo de 10 días desde el inicio",
+    "Hasta la resolución",
+    "Hasta la propuesta de resolución, incluido el trámite de audiencia"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 53.1.e y art. 76.1: en cualquier fase anterior al trámite de audiencia."
+  },
+  {
+   "id": "L39-T4-003",
+   "enunciado": "En el procedimiento sancionador, el presunto responsable tiene derecho a (art. 53.2):",
+   "opciones": [
+    "La presunción de no existencia de responsabilidad administrativa",
+    "Elegir al instructor",
+    "No ser notificado hasta la propuesta de resolución",
+    "Que se resuelva en un mes"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 53.2.b: presunción de no existencia de responsabilidad mientras no se demuestre lo contrario."
+  },
+  {
+   "id": "L39-T4-004",
+   "enunciado": "¿Dónde pueden consultar el estado de tramitación quienes se relacionan electrónicamente con la Administración?",
+   "opciones": [
+    "En el Punto de Acceso General electrónico",
+    "Solo en las oficinas de registro",
+    "En el BOE",
+    "En el tablón edictal único"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 53.1.a: en el Punto de Acceso General electrónico de la Administración."
+  },
+  {
+   "id": "L39-T4-005",
+   "enunciado": "Las medidas provisionales adoptadas antes de iniciar el procedimiento deben confirmarse en el acuerdo de iniciación dentro de:",
+   "opciones": [
+    "10 días",
+    "1 mes",
+    "15 días",
+    "3 meses"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 56.2: el acuerdo de iniciación debe efectuarse dentro de los 15 días siguientes a su adopción; si no, quedan sin efecto."
+  },
+  {
+   "id": "L39-T4-006",
+   "enunciado": "Iniciado el procedimiento, ¿quién puede adoptar medidas provisionales?",
+   "opciones": [
+    "El órgano administrativo competente para resolver",
+    "El superior jerárquico del instructor",
+    "El órgano instructor siempre",
+    "Solo un juez"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 56.1: el órgano competente para resolver, de oficio o a instancia de parte, motivadamente."
+  },
+  {
+   "id": "L39-T4-007",
+   "enunciado": "¿Cuál de estos principios NO cita el art. 56.1 para adoptar medidas provisionales?",
+   "opciones": [
+    "Efectividad",
+    "Celeridad",
+    "Menor onerosidad",
+    "Proporcionalidad"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 56.1: proporcionalidad, efectividad y menor onerosidad."
+  },
+  {
+   "id": "L39-T4-008",
+   "enunciado": "Contra el acuerdo de acumulación de procedimientos (art. 57):",
+   "opciones": [
+    "No procede recurso alguno",
+    "Cabe recurso de alzada",
+    "Cabe recurso potestativo de reposición",
+    "Cabe recurso extraordinario de revisión"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 57: contra el acuerdo de acumulación no procederá recurso alguno."
+  },
+  {
+   "id": "L39-T4-009",
+   "enunciado": "¿Cuál NO es una forma de iniciación de oficio según el art. 58?",
+   "opciones": [
+    "Petición razonada de otros órganos",
+    "Solicitud del interesado",
+    "Propia iniciativa",
+    "Orden superior"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 58: propia iniciativa, orden superior, petición razonada o denuncia. La solicitud del interesado es la otra clase de iniciación."
+  },
+  {
+   "id": "L39-T4-010",
+   "enunciado": "La petición razonada de otro órgano para iniciar un procedimiento (art. 61):",
+   "opciones": [
+    "Debe ser aprobada por el Consejo de Ministros",
+    "Vincula siempre al órgano competente",
+    "Solo vincula en el sancionador",
+    "No vincula, pero deben comunicarse los motivos si no se inicia"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 61.2: no vincula, si bien deberá comunicar los motivos por los que no procede la iniciación."
+  },
+  {
+   "id": "L39-T4-011",
+   "enunciado": "La presentación de una denuncia (art. 62.5):",
+   "opciones": [
+    "Suspende cualquier otro procedimiento",
+    "Confiere siempre la condición de interesado",
+    "No confiere, por sí sola, la condición de interesado",
+    "Obliga a iniciar el procedimiento"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 62.5: no confiere, por sí sola, la condición de interesado."
+  },
+  {
+   "id": "L39-T4-012",
+   "enunciado": "El denunciante que participó en la infracción queda exento de la multa si, entre otros requisitos:",
+   "opciones": [
+    "Paga el 50 % de la multa",
+    "Lo autoriza el Consejo de Estado",
+    "Es el primero en aportar elementos de prueba que permitan iniciar el procedimiento o comprobar la infracción",
+    "Lo solicita en el plazo de un mes"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 62.4: debe ser el primero en aportar pruebas, sin que hubiera elementos suficientes, reparar el perjuicio, cesar en la infracción y no destruir pruebas."
+  },
+  {
+   "id": "L39-T4-013",
+   "enunciado": "Los procedimientos de naturaleza sancionadora se inician (art. 63):",
+   "opciones": [
+    "Siempre por denuncia",
+    "De oficio o a solicitud del interesado",
+    "Siempre de oficio",
+    "A petición del Ministerio Fiscal"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 63.1: siempre de oficio, con separación entre fase instructora y sancionadora."
+  },
+  {
+   "id": "L39-T4-014",
+   "enunciado": "En el procedimiento sancionador, la fase instructora y la sancionadora:",
+   "opciones": [
+    "Las realiza siempre un juez",
+    "Se encomiendan a órganos distintos",
+    "Son una sola fase",
+    "Las realiza el mismo órgano"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 63.1: debida separación entre la fase instructora y la sancionadora, encomendadas a órganos distintos."
+  },
+  {
+   "id": "L39-T4-015",
+   "enunciado": "Si el acuerdo de iniciación sancionador no tiene elementos para calificar los hechos, la calificación podrá hacerse después mediante:",
+   "opciones": [
+    "Un acta de inspección",
+    "Una declaración responsable",
+    "Un pliego de cargos",
+    "Una denuncia"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 64.3: excepcionalmente, mediante un pliego de cargos notificado a los interesados."
+  },
+  {
+   "id": "L39-T4-016",
+   "enunciado": "Plazo para que los lesionados aleguen en un procedimiento de responsabilidad patrimonial iniciado de oficio (art. 65):",
+   "opciones": [
+    "5 días",
+    "10 días",
+    "1 mes",
+    "15 días"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 65.2: plazo de diez días."
+  },
+  {
+   "id": "L39-T4-017",
+   "enunciado": "El derecho a reclamar responsabilidad patrimonial prescribe (art. 67):",
+   "opciones": [
+    "A los 6 meses",
+    "Al año",
+    "A los 2 años",
+    "A los 4 años"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 67.1: al año de producido el hecho o de manifestarse su efecto lesivo."
+  },
+  {
+   "id": "L39-T4-018",
+   "enunciado": "En daños físicos o psíquicos, el plazo para reclamar responsabilidad patrimonial empieza a contar:",
+   "opciones": [
+    "Desde el accidente",
+    "Desde la curación o la determinación del alcance de las secuelas",
+    "Desde la denuncia",
+    "Desde la primera visita médica"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 67.1."
+  },
+  {
+   "id": "L39-T4-019",
+   "enunciado": "Plazo para subsanar una solicitud incompleta (art. 68):",
+   "opciones": [
+    "15 días",
+    "20 días",
+    "10 días",
+    "5 días"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 68.1: diez días, con indicación de que si no se hace se le tendrá por desistido."
+  },
+  {
+   "id": "L39-T4-020",
+   "enunciado": "¿En qué procedimientos NO puede ampliarse el plazo de subsanación hasta cinco días?",
+   "opciones": [
+    "En los iniciados de oficio",
+    "En los selectivos o de concurrencia competitiva",
+    "En los sancionadores",
+    "En los de responsabilidad patrimonial"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 68.2."
+  },
+  {
+   "id": "L39-T4-021",
+   "enunciado": "Si un sujeto obligado a relacionarse electrónicamente presenta su solicitud en papel, ¿qué fecha se toma como de presentación?",
+   "opciones": [
+    "La de la resolución",
+    "La de la presentación en papel",
+    "La del registro de salida",
+    "La de la subsanación electrónica"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 68.4: la fecha en que se haya realizado la subsanación."
+  },
+  {
+   "id": "L39-T4-022",
+   "enunciado": "La declaración responsable y la comunicación permiten ejercer el derecho o iniciar la actividad (art. 69):",
+   "opciones": [
+    "Desde el día de su presentación",
+    "Tras la comprobación administrativa",
+    "Desde su publicación en el BOE",
+    "Tras un mes sin respuesta"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 69.3: desde el día de su presentación, sin perjuicio de las facultades de comprobación."
+  },
+  {
+   "id": "L39-T4-023",
+   "enunciado": "¿Pueden exigirse acumulativamente declaración responsable y comunicación para una misma actividad?",
+   "opciones": [
+    "Sí, siempre",
+    "Sí, si lo dice un reglamento",
+    "No, solo una de las dos",
+    "Solo en actividades de riesgo"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 69.6: únicamente será exigible una u otra, sin que sea posible exigir ambas."
+  },
+  {
+   "id": "L39-T4-024",
+   "enunciado": "¿Cuál de estos elementos NO forma parte del expediente administrativo (art. 70.4)?",
+   "opciones": [
+    "La copia de la resolución",
+    "Los borradores y notas",
+    "Las notificaciones",
+    "Los informes preceptivos"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 70.4: no forman parte la información auxiliar o de apoyo como notas, borradores, opiniones o informes internos."
+  },
+  {
+   "id": "L39-T4-025",
+   "enunciado": "Según el art. 71, en el despacho de expedientes de homogénea naturaleza se guardará:",
+   "opciones": [
+    "El orden que decida el interesado",
+    "El orden alfabético",
+    "El orden de importancia económica",
+    "El orden riguroso de incoación, salvo orden motivada en contrario"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 71.2; su incumplimiento da lugar a responsabilidad disciplinaria."
+  },
+  {
+   "id": "L39-T4-026",
+   "enunciado": "Plazo general para que los interesados cumplimenten trámites (art. 73):",
+   "opciones": [
+    "1 mes",
+    "15 días",
+    "10 días",
+    "5 días"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 73.1: diez días desde el siguiente a la notificación, salvo plazo distinto."
+  },
+  {
+   "id": "L39-T4-027",
+   "enunciado": "¿Qué cuestión incidental suspende la tramitación del procedimiento (art. 74)?",
+   "opciones": [
+    "La recusación",
+    "La abstención",
+    "Cualquiera",
+    "La nulidad de actuaciones"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 74: las cuestiones incidentales no suspenden la tramitación, salvo la recusación."
+  },
+  {
+   "id": "L39-T4-028",
+   "enunciado": "Período ordinario de prueba (art. 77.2):",
+   "opciones": [
+    "No inferior a 5 ni superior a 15 días",
+    "No inferior a 10 ni superior a 30 días",
+    "Entre 15 días y 2 meses",
+    "Un mes fijo"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 77.2; el período extraordinario no puede superar 10 días."
+  },
+  {
+   "id": "L39-T4-029",
+   "enunciado": "El instructor puede rechazar las pruebas propuestas por los interesados cuando sean:",
+   "opciones": [
+    "Manifiestamente improcedentes o innecesarias, mediante resolución motivada",
+    "Costosas",
+    "De carácter pericial",
+    "Presentadas en papel"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 77.3."
+  },
+  {
+   "id": "L39-T4-030",
+   "enunciado": "Los hechos declarados probados por resoluciones judiciales penales firmes:",
+   "opciones": [
+    "Solo vinculan si lo pide el interesado",
+    "Vinculan solo en responsabilidad patrimonial",
+    "Vinculan a las Administraciones en los procedimientos sancionadores",
+    "No afectan al procedimiento administrativo"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 77.4."
+  },
+  {
+   "id": "L39-T4-031",
+   "enunciado": "Salvo disposición expresa en contrario, los informes son (art. 80):",
+   "opciones": [
+    "Facultativos y no vinculantes",
+    "Preceptivos y no vinculantes",
+    "Facultativos y vinculantes",
+    "Preceptivos y vinculantes"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 80.1."
+  },
+  {
+   "id": "L39-T4-032",
+   "enunciado": "Plazo general para emitir informes (art. 80.2):",
+   "opciones": [
+    "5 días",
+    "10 días",
+    "15 días",
+    "1 mes"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 80.2: diez días, salvo otro plazo."
+  },
+  {
+   "id": "L39-T4-033",
+   "enunciado": "En responsabilidad patrimonial, el dictamen del Consejo de Estado es preceptivo cuando la indemnización reclamada es:",
+   "opciones": [
+    "Superior a 6.000 €",
+    "En todo caso",
+    "Superior a 100.000 €",
+    "Igual o superior a 50.000 € (o la cuantía autonómica)"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 81.2."
+  },
+  {
+   "id": "L39-T4-034",
+   "enunciado": "Plazo del trámite de audiencia (art. 82.2):",
+   "opciones": [
+    "No inferior a 10 ni superior a 15 días",
+    "20 días",
+    "No inferior a 15 ni superior a 20 días",
+    "No inferior a 5 ni superior a 10 días"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 82.2."
+  },
+  {
+   "id": "L39-T4-035",
+   "enunciado": "El trámite de audiencia se realiza:",
+   "opciones": [
+    "Después de la resolución",
+    "Inmediatamente antes de redactar la propuesta de resolución",
+    "Al inicio del procedimiento",
+    "Después del dictamen del Consejo de Estado"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 82.1; además es anterior al informe jurídico y al dictamen del Consejo de Estado."
+  },
+  {
+   "id": "L39-T4-036",
+   "enunciado": "En el trámite de información pública, el plazo para alegaciones nunca podrá ser inferior a:",
+   "opciones": [
+    "15 días",
+    "10 días",
+    "20 días",
+    "30 días"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 83.2."
+  },
+  {
+   "id": "L39-T4-037",
+   "enunciado": "Comparecer en el trámite de información pública:",
+   "opciones": [
+    "Impide recurrir después",
+    "Obliga a la Administración a estimar las alegaciones",
+    "No otorga por sí misma la condición de interesado, pero da derecho a una respuesta razonada",
+    "Otorga la condición de interesado"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 83.3."
+  },
+  {
+   "id": "L39-T4-038",
+   "enunciado": "¿Cuál NO es una forma de terminación del procedimiento según el art. 84?",
+   "opciones": [
+    "Caducidad",
+    "Desistimiento",
+    "Prescripción del plazo de alzada",
+    "Resolución"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 84: resolución, desistimiento, renuncia, caducidad e imposibilidad material sobrevenida."
+  },
+  {
+   "id": "L39-T4-039",
+   "enunciado": "Reducción mínima de la sanción pecuniaria por reconocimiento de responsabilidad o por pago voluntario (art. 85):",
+   "opciones": [
+    "50 %, acumulable",
+    "25 %, no acumulable",
+    "10 %, no acumulable",
+    "20 %, acumulable"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 85.3: al menos el 20 %, acumulables entre sí, condicionadas a renunciar a recursos en vía administrativa."
+  },
+  {
+   "id": "L39-T4-040",
+   "enunciado": "Plazo máximo de las actuaciones complementarias (art. 87):",
+   "opciones": [
+    "10 días",
+    "1 mes",
+    "7 días",
+    "15 días"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 87: no superior a 15 días; los interesados tienen 7 días para alegar y se suspende el plazo para resolver."
+  },
+  {
+   "id": "L39-T4-041",
+   "enunciado": "En los procedimientos iniciados a solicitud del interesado, la resolución (art. 88.2):",
+   "opciones": [
+    "Debe estimar siempre la solicitud",
+    "Será congruente con lo pedido y nunca podrá agravar su situación inicial",
+    "Puede agravar su situación inicial",
+    "Solo resuelve las cuestiones de forma"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 88.2."
+  },
+  {
+   "id": "L39-T4-042",
+   "enunciado": "Si el órgano que resuelve un sancionador considera que la infracción reviste mayor gravedad que la propuesta, el inculpado puede alegar en:",
+   "opciones": [
+    "15 días",
+    "1 mes",
+    "5 días",
+    "10 días"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 90.2: plazo de quince días."
+  },
+  {
+   "id": "L39-T4-043",
+   "enunciado": "En responsabilidad patrimonial, transcurridos seis meses sin resolución expresa:",
+   "opciones": [
+    "Se entiende estimada la reclamación",
+    "Se remite al Consejo de Estado",
+    "Puede entenderse que la resolución es contraria a la indemnización",
+    "Caduca el procedimiento"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 91.3: silencio desestimatorio."
+  },
+  {
+   "id": "L39-T4-044",
+   "enunciado": "Tras el desistimiento de un interesado, los terceros personados pueden instar la continuación en:",
+   "opciones": [
+    "5 días",
+    "15 días",
+    "1 mes",
+    "10 días"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 94.4."
+  },
+  {
+   "id": "L39-T4-045",
+   "enunciado": "Plazo de caducidad por paralización imputable al interesado (art. 95):",
+   "opciones": [
+    "6 meses",
+    "2 meses",
+    "3 meses",
+    "1 mes"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 95.1: la Administración le advierte de que, transcurridos tres meses, se producirá la caducidad."
+  },
+  {
+   "id": "L39-T4-046",
+   "enunciado": "Los procedimientos caducados (art. 95.3):",
+   "opciones": [
+    "Interrumpen la prescripción",
+    "No interrumpen el plazo de prescripción",
+    "Producen por sí solos la prescripción",
+    "Impiden iniciar uno nuevo"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 95.3: la caducidad no produce por sí sola la prescripción, pero los procedimientos caducados no la interrumpen."
+  },
+  {
+   "id": "L39-T4-047",
+   "enunciado": "Plazo para resolver un procedimiento en tramitación simplificada (art. 96.6):",
+   "opciones": [
+    "3 meses",
+    "30 días",
+    "15 días",
+    "10 días"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 96.6: treinta días desde el siguiente a la notificación del acuerdo, salvo que reste menos por la ordinaria."
+  },
+  {
+   "id": "L39-T4-048",
+   "enunciado": "En la tramitación simplificada, el trámite de audiencia se realiza:",
+   "opciones": [
+    "Solo en sancionadores",
+    "Siempre",
+    "Nunca",
+    "Solo cuando la resolución vaya a ser desfavorable para el interesado"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 96.6.d."
+  },
+  {
+   "id": "L39-T4-049",
+   "enunciado": "En un sancionador por infracción leve tramitado de forma simplificada, la oposición expresa del interesado:",
+   "opciones": [
+    "No cabe",
+    "Suspende el procedimiento",
+    "Obliga a seguir la tramitación ordinaria",
+    "Lo archiva"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 96.5: sin que quepa la oposición expresa prevista en el apartado 2."
+  },
+  {
+   "id": "L39-T4-050",
+   "enunciado": "¿Cuál de estos actos NO es inmediatamente ejecutivo según el art. 98?",
+   "opciones": [
+    "Una licencia de obras",
+    "Una resolución sancionadora contra la que quepa recurso en vía administrativa, incluido el potestativo de reposición",
+    "Un acto de trámite",
+    "Una orden de demolición firme"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 98.1.b."
+  },
+  {
+   "id": "L39-T4-051",
+   "enunciado": "¿Cuál NO es un medio de ejecución forzosa (art. 100)?",
+   "opciones": [
+    "Ejecución subsidiaria",
+    "Sanción disciplinaria",
+    "Multa coercitiva",
+    "Apremio sobre el patrimonio"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 100.1: apremio, ejecución subsidiaria, multa coercitiva y compulsión sobre las personas."
+  },
+  {
+   "id": "L39-T4-052",
+   "enunciado": "Si son admisibles varios medios de ejecución forzosa, se elegirá:",
+   "opciones": [
+    "El que elija el interesado",
+    "El más rápido",
+    "El menos restrictivo de la libertad individual",
+    "El más económico"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 100.2."
+  },
+  {
+   "id": "L39-T4-053",
+   "enunciado": "La ejecución subsidiaria procede cuando se trate de actos:",
+   "opciones": [
+    "Personalísimos",
+    "De no hacer",
+    "Que por no ser personalísimos pueden ser realizados por sujeto distinto del obligado",
+    "De pago de cantidad líquida"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 102.1; se hace a costa del obligado."
+  },
+  {
+   "id": "L39-T4-054",
+   "enunciado": "La multa coercitiva (art. 103):",
+   "opciones": [
+    "Es independiente de las sanciones y compatible con ellas",
+    "Solo puede imponerse una vez",
+    "Sustituye a la sanción",
+    "Es una sanción"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 103.2."
+  },
+  {
+   "id": "L39-T4-055",
+   "enunciado": "Contra las actuaciones de los órganos administrativos en materia de su competencia y conforme al procedimiento legal (art. 105):",
+   "opciones": [
+    "Cabe recurso de amparo directo",
+    "No se admiten a trámite acciones posesorias",
+    "Cabe acción reivindicatoria civil inmediata",
+    "Caben acciones posesorias"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 105."
+  }
+ ]
+}

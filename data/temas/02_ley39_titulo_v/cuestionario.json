@@ -1,0 +1,665 @@
+{
+ "tema": "Ley 39/2015 - Título V: revisión de los actos en vía administrativa",
+ "preguntas": [
+  {
+   "id": "L39-T5-001",
+   "enunciado": "¿Qué artículos comprende el Título V de la Ley 39/2015?",
+   "opciones": [
+    "Arts. 106 a 111",
+    "Arts. 112 a 133",
+    "Arts. 53 a 105",
+    "Arts. 106 a 126"
+   ],
+   "correcta": 3,
+   "explicacion": "El Título V (revisión de los actos en vía administrativa) abarca los arts. 106 a 126."
+  },
+  {
+   "id": "L39-T5-002",
+   "enunciado": "La revisión de oficio de actos nulos (art. 106) puede realizarse:",
+   "opciones": [
+    "En el plazo de 6 meses desde el acto",
+    "En el plazo de 4 años",
+    "En el plazo de 1 año",
+    "En cualquier momento"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 106.1: en cualquier momento."
+  },
+  {
+   "id": "L39-T5-003",
+   "enunciado": "Para declarar de oficio la nulidad de un acto se requiere:",
+   "opciones": [
+    "Dictamen favorable del Consejo de Estado u órgano consultivo equivalente de la Comunidad Autónoma",
+    "Acuerdo del Consejo de Ministros en todo caso",
+    "Autorización judicial",
+    "Informe del servicio jurídico"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 106.1: previo dictamen favorable."
+  },
+  {
+   "id": "L39-T5-004",
+   "enunciado": "¿Qué actos pueden ser revisados de oficio por nulidad según el art. 106.1?",
+   "opciones": [
+    "Los que hayan puesto fin a la vía administrativa o no hayan sido recurridos en plazo",
+    "Solo las disposiciones generales",
+    "Solo los actos favorables",
+    "Cualquier acto, aunque esté recurrido en plazo"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 106.1, por las causas del art. 47.1."
+  },
+  {
+   "id": "L39-T5-005",
+   "enunciado": "La revisión de oficio de disposiciones administrativas nulas (art. 106.2) puede iniciarse:",
+   "opciones": [
+    "Solo a solicitud del interesado",
+    "De oficio o a solicitud del interesado",
+    "Solo de oficio",
+    "Solo a petición del Consejo de Estado"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 106.2: las Administraciones de oficio podrán declarar la nulidad de las disposiciones (art. 47.2)."
+  },
+  {
+   "id": "L39-T5-006",
+   "enunciado": "Si un procedimiento de revisión de oficio de un acto nulo iniciado de oficio no se resuelve en 6 meses:",
+   "opciones": [
+    "Se produce la caducidad",
+    "Se entiende desestimado",
+    "Se entiende estimado",
+    "Se prorroga 3 meses"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 106.5: caducidad si se inició de oficio; si se inició a solicitud, se puede entender desestimado."
+  },
+  {
+   "id": "L39-T5-007",
+   "enunciado": "Si la revisión de oficio de un acto nulo se inició a solicitud del interesado y pasan 6 meses sin resolver:",
+   "opciones": [
+    "Se remite al juez",
+    "Caducidad",
+    "Se puede entender desestimada por silencio",
+    "Se entiende estimada"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 106.5."
+  },
+  {
+   "id": "L39-T5-008",
+   "enunciado": "Al declarar la nulidad de una disposición, los actos firmes dictados en su aplicación:",
+   "opciones": [
+    "Se anulan automáticamente",
+    "Deben revisarse en 6 meses",
+    "Se suspenden",
+    "Subsisten"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 106.4: subsisten los actos firmes dictados en aplicación de la disposición."
+  },
+  {
+   "id": "L39-T5-009",
+   "enunciado": "La declaración de lesividad se refiere a actos:",
+   "opciones": [
+    "Anulables favorables para los interesados",
+    "Nulos desfavorables",
+    "Firmes de gravamen",
+    "Nulos favorables"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 107.1: actos favorables anulables (art. 48), que luego se impugnan ante el contencioso."
+  },
+  {
+   "id": "L39-T5-010",
+   "enunciado": "Plazo máximo para adoptar la declaración de lesividad:",
+   "opciones": [
+    "1 año",
+    "4 años",
+    "En cualquier momento",
+    "2 años"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 107.2: no podrá adoptarse una vez transcurridos cuatro años desde que se dictó el acto."
+  },
+  {
+   "id": "L39-T5-011",
+   "enunciado": "Tras declarar la lesividad, la Administración:",
+   "opciones": [
+    "Lo revoca",
+    "Anula ella misma el acto",
+    "Lo remite al Consejo de Estado",
+    "Impugna el acto ante el orden jurisdiccional contencioso-administrativo"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 107.1."
+  },
+  {
+   "id": "L39-T5-012",
+   "enunciado": "Contra la declaración de lesividad:",
+   "opciones": [
+    "Cabe recurso extraordinario de revisión",
+    "No cabe recurso, aunque puede notificarse a efectos informativos",
+    "Cabe reposición",
+    "Cabe alzada"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 107.2."
+  },
+  {
+   "id": "L39-T5-013",
+   "enunciado": "Si pasan 6 meses desde el inicio del procedimiento de lesividad sin declararla:",
+   "opciones": [
+    "Se entiende desestimada",
+    "Se produce la caducidad",
+    "Se entiende declarada",
+    "Se prorroga"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 107.3."
+  },
+  {
+   "id": "L39-T5-014",
+   "enunciado": "En las entidades locales, ¿quién adopta la declaración de lesividad?",
+   "opciones": [
+    "El Alcalde",
+    "La Junta de Gobierno Local",
+    "El Secretario",
+    "El Pleno de la Corporación o, en su defecto, el órgano colegiado superior"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 107.5."
+  },
+  {
+   "id": "L39-T5-015",
+   "enunciado": "Iniciado un procedimiento de revisión de oficio, la ejecución del acto puede suspenderse cuando:",
+   "opciones": [
+    "Pudiera causar perjuicios de imposible o difícil reparación",
+    "Nunca",
+    "Siempre de forma automática",
+    "Lo pida cualquier persona"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 108."
+  },
+  {
+   "id": "L39-T5-016",
+   "enunciado": "La revocación del art. 109.1 se refiere a actos:",
+   "opciones": [
+    "Favorables",
+    "De gravamen o desfavorables",
+    "Nulos",
+    "Firmes favorables"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 109.1: mientras no haya transcurrido el plazo de prescripción."
+  },
+  {
+   "id": "L39-T5-017",
+   "enunciado": "La rectificación de errores materiales, de hecho o aritméticos puede hacerse:",
+   "opciones": [
+    "En 4 años",
+    "Solo a instancia del interesado",
+    "En el plazo de recurso",
+    "En cualquier momento, de oficio o a instancia de los interesados"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 109.2."
+  },
+  {
+   "id": "L39-T5-018",
+   "enunciado": "¿Cuál NO es un límite de las facultades de revisión según el art. 110?",
+   "opciones": [
+    "El derecho de los particulares",
+    "La conveniencia política",
+    "La equidad",
+    "La buena fe"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 110: equidad, buena fe, derecho de los particulares o las leyes."
+  },
+  {
+   "id": "L39-T5-019",
+   "enunciado": "En la AGE, ¿quién revisa de oficio los actos dictados por los Ministros?",
+   "opciones": [
+    "El Secretario de Estado",
+    "El Consejo de Estado",
+    "El propio Ministro",
+    "El Consejo de Ministros"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 111.a."
+  },
+  {
+   "id": "L39-T5-020",
+   "enunciado": "En la AGE, los Secretarios de Estado revisan de oficio los actos:",
+   "opciones": [
+    "De los Ministros",
+    "De cualquier organismo público",
+    "Del Consejo de Ministros",
+    "De los órganos directivos de ellos dependientes"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 111.b.2.º."
+  },
+  {
+   "id": "L39-T5-021",
+   "enunciado": "Los actos de trámite son recurribles cuando:",
+   "opciones": [
+    "Siempre",
+    "Deciden directa o indirectamente el fondo, impiden continuar, o producen indefensión o perjuicio irreparable",
+    "Nunca",
+    "Solo si lo autoriza el instructor"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 112.1 (actos de trámite cualificados)."
+  },
+  {
+   "id": "L39-T5-022",
+   "enunciado": "Contra las disposiciones administrativas de carácter general:",
+   "opciones": [
+    "Cabe alzada",
+    "Cabe recurso extraordinario de revisión",
+    "Cabe reposición",
+    "No cabe recurso en vía administrativa"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 112.3."
+  },
+  {
+   "id": "L39-T5-023",
+   "enunciado": "Las leyes pueden sustituir el recurso de alzada por procedimientos de:",
+   "opciones": [
+    "Impugnación, reclamación, conciliación, mediación y arbitraje",
+    "Reposición obligatoria",
+    "Revisión de oficio",
+    "Queja ante el Defensor del Pueblo"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 112.2, ante órganos colegiados o comisiones no sometidas a instrucciones jerárquicas."
+  },
+  {
+   "id": "L39-T5-024",
+   "enunciado": "¿Cuál de estos actos NO pone fin a la vía administrativa según el art. 114.1?",
+   "opciones": [
+    "La resolución de los procedimientos de responsabilidad patrimonial",
+    "Las resoluciones de órganos sin superior jerárquico, salvo que una ley diga lo contrario",
+    "Las resoluciones de los recursos de alzada",
+    "Los actos de un Subdirector general en materia de contratación"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 114: los órganos directivos con nivel de Director general o superior agotan la vía solo en materia de personal."
+  },
+  {
+   "id": "L39-T5-025",
+   "enunciado": "En el ámbito estatal, los órganos directivos con nivel de Director general o superior ponen fin a la vía administrativa:",
+   "opciones": [
+    "Nunca",
+    "En materia de personal",
+    "En materia de contratación",
+    "En todas sus competencias"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 114.2.c."
+  },
+  {
+   "id": "L39-T5-026",
+   "enunciado": "El error en la calificación del recurso por parte del recurrente:",
+   "opciones": [
+    "Obliga a presentarlo de nuevo",
+    "Suspende el plazo",
+    "No impide su tramitación si se deduce su verdadero carácter",
+    "Determina su inadmisión"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 115.2."
+  },
+  {
+   "id": "L39-T5-027",
+   "enunciado": "Los vicios que hagan anulable un acto no podrán ser alegados por:",
+   "opciones": [
+    "La Administración",
+    "Los terceros",
+    "Quienes los hubieren causado",
+    "Los interesados"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 115.3."
+  },
+  {
+   "id": "L39-T5-028",
+   "enunciado": "¿Cuál NO es una causa de inadmisión de un recurso (art. 116)?",
+   "opciones": [
+    "Haber transcurrido el plazo para interponerlo",
+    "Haberse presentado ante el órgano que dictó el acto",
+    "Carecer de legitimación el recurrente",
+    "Carecer manifiestamente de fundamento"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 116. Presentar la alzada ante el órgano que dictó el acto está permitido (art. 121.2)."
+  },
+  {
+   "id": "L39-T5-029",
+   "enunciado": "Regla general sobre la interposición de un recurso y la ejecución del acto (art. 117):",
+   "opciones": [
+    "Suspende solo en la alzada",
+    "Suspende siempre la ejecución",
+    "No suspende la ejecución, salvo que una disposición diga lo contrario",
+    "Suspende si el acto es favorable"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 117.1."
+  },
+  {
+   "id": "L39-T5-030",
+   "enunciado": "La ejecución se entiende suspendida si el órgano no resuelve sobre la solicitud de suspensión en:",
+   "opciones": [
+    "10 días",
+    "3 meses",
+    "15 días",
+    "1 mes"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 117.3: un mes desde la entrada de la solicitud en el registro electrónico."
+  },
+  {
+   "id": "L39-T5-031",
+   "enunciado": "Puede suspenderse la ejecución del acto recurrido cuando la impugnación se fundamente en:",
+   "opciones": [
+    "Una causa de anulabilidad",
+    "Un error material",
+    "La falta de motivación",
+    "Una causa de nulidad de pleno derecho del art. 47.1"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 117.2.b; o cuando la ejecución pueda causar perjuicios de imposible o difícil reparación."
+  },
+  {
+   "id": "L39-T5-032",
+   "enunciado": "En la tramitación de un recurso, si hay hechos o documentos nuevos, se da audiencia a los interesados por un plazo:",
+   "opciones": [
+    "De 1 mes",
+    "No inferior a 10 ni superior a 15 días",
+    "De 20 días",
+    "No inferior a 5 ni superior a 10 días"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 118.1."
+  },
+  {
+   "id": "L39-T5-033",
+   "enunciado": "A efectos del art. 118, ¿cuál de estos SÍ podría ser un documento nuevo?",
+   "opciones": [
+    "Los informes",
+    "Las propuestas",
+    "El propio recurso",
+    "Un documento no recogido en el expediente originario"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 118.3: el recurso, los informes y las propuestas no son documentos nuevos."
+  },
+  {
+   "id": "L39-T5-034",
+   "enunciado": "Cuando existe vicio de forma y no procede resolver sobre el fondo, se ordenará:",
+   "opciones": [
+    "Un nuevo recurso",
+    "El archivo",
+    "La retroacción del procedimiento al momento del vicio",
+    "La nulidad del procedimiento completo"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 119.2."
+  },
+  {
+   "id": "L39-T5-035",
+   "enunciado": "La resolución de un recurso, ¿puede agravar la situación inicial del recurrente?",
+   "opciones": [
+    "Sí, si lo propone el instructor",
+    "Solo en sancionadores",
+    "Sí, si hay nuevas pruebas",
+    "En ningún caso"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 119.3: prohibición de la reformatio in peius."
+  },
+  {
+   "id": "L39-T5-036",
+   "enunciado": "El recurso de alzada procede contra actos que:",
+   "opciones": [
+    "Son disposiciones generales",
+    "No ponen fin a la vía administrativa",
+    "Son firmes",
+    "Ponen fin a la vía administrativa"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 121.1."
+  },
+  {
+   "id": "L39-T5-037",
+   "enunciado": "El recurso de alzada se resuelve por:",
+   "opciones": [
+    "El órgano superior jerárquico del que lo dictó",
+    "El mismo órgano que dictó el acto",
+    "El juez contencioso",
+    "El Consejo de Estado"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 121.1."
+  },
+  {
+   "id": "L39-T5-038",
+   "enunciado": "A efectos del recurso de alzada, los tribunales de selección de personal se consideran dependientes:",
+   "opciones": [
+    "Del propio tribunal",
+    "Del INAP siempre",
+    "Del órgano al que estén adscritos o, en su defecto, del que nombró a su presidente",
+    "Del Consejo de Ministros"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 121.1."
+  },
+  {
+   "id": "L39-T5-039",
+   "enunciado": "Si la alzada se presenta ante el órgano que dictó el acto, éste debe remitirla al competente en:",
+   "opciones": [
+    "10 días",
+    "5 días",
+    "15 días",
+    "1 mes"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 121.2, con su informe y copia completa y ordenada del expediente."
+  },
+  {
+   "id": "L39-T5-040",
+   "enunciado": "Plazo para interponer recurso de alzada contra un acto expreso:",
+   "opciones": [
+    "10 días",
+    "15 días",
+    "1 mes",
+    "3 meses"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 122.1."
+  },
+  {
+   "id": "L39-T5-041",
+   "enunciado": "Plazo máximo para dictar y notificar la resolución del recurso de alzada:",
+   "opciones": [
+    "6 meses",
+    "3 meses",
+    "2 meses",
+    "1 mes"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 122.2; transcurrido, se entiende desestimado, salvo el art. 24.1 tercer párrafo."
+  },
+  {
+   "id": "L39-T5-042",
+   "enunciado": "Contra la resolución de un recurso de alzada cabe:",
+   "opciones": [
+    "Reposición",
+    "Otra alzada",
+    "Ningún recurso administrativo, ni siquiera el extraordinario",
+    "Solo el recurso extraordinario de revisión en los casos del art. 125.1"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 122.3."
+  },
+  {
+   "id": "L39-T5-043",
+   "enunciado": "El recurso potestativo de reposición procede contra actos que:",
+   "opciones": [
+    "Ponen fin a la vía administrativa",
+    "No ponen fin a la vía administrativa",
+    "Son de trámite no cualificados",
+    "Son disposiciones generales"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 123.1."
+  },
+  {
+   "id": "L39-T5-044",
+   "enunciado": "El recurso potestativo de reposición se interpone ante:",
+   "opciones": [
+    "El Defensor del Pueblo",
+    "El mismo órgano que dictó el acto",
+    "El Consejo de Estado",
+    "El superior jerárquico"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 123.1."
+  },
+  {
+   "id": "L39-T5-045",
+   "enunciado": "Si se interpone recurso de reposición, ¿cuándo puede acudirse al contencioso-administrativo?",
+   "opciones": [
+    "A los 6 meses",
+    "Inmediatamente",
+    "Nunca",
+    "Cuando se resuelva expresamente o se produzca la desestimación presunta"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 123.2."
+  },
+  {
+   "id": "L39-T5-046",
+   "enunciado": "Plazo máximo para resolver el recurso de reposición:",
+   "opciones": [
+    "10 días",
+    "1 mes",
+    "2 meses",
+    "3 meses"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 124.2."
+  },
+  {
+   "id": "L39-T5-047",
+   "enunciado": "Contra la resolución de un recurso de reposición:",
+   "opciones": [
+    "Cabe alzada",
+    "Cabe otra reposición",
+    "Cabe reposición ante el superior",
+    "No podrá interponerse de nuevo dicho recurso"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 124.3."
+  },
+  {
+   "id": "L39-T5-048",
+   "enunciado": "Si el acto no es expreso, el recurso de alzada o de reposición puede interponerse:",
+   "opciones": [
+    "En 1 mes",
+    "En 6 meses",
+    "En 3 meses",
+    "En cualquier momento a partir del día siguiente a la producción de los efectos del silencio"
+   ],
+   "correcta": 3,
+   "explicacion": "Arts. 122.1 y 124.1."
+  },
+  {
+   "id": "L39-T5-049",
+   "enunciado": "El recurso extraordinario de revisión procede contra:",
+   "opciones": [
+    "Actos de trámite",
+    "Actos firmes en vía administrativa",
+    "Actos que no ponen fin a la vía",
+    "Disposiciones generales"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 125.1."
+  },
+  {
+   "id": "L39-T5-050",
+   "enunciado": "¿Quién resuelve el recurso extraordinario de revisión?",
+   "opciones": [
+    "El Tribunal Supremo",
+    "El órgano administrativo que dictó el acto",
+    "El superior jerárquico",
+    "El Consejo de Estado"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 125.1: el órgano que los dictó, que también es el competente para resolver."
+  },
+  {
+   "id": "L39-T5-051",
+   "enunciado": "Plazo para interponer el recurso extraordinario de revisión por error de hecho que resulte de los documentos del expediente:",
+   "opciones": [
+    "3 meses",
+    "4 años",
+    "En cualquier momento",
+    "1 año"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 125.2: cuatro años desde la notificación de la resolución impugnada."
+  },
+  {
+   "id": "L39-T5-052",
+   "enunciado": "Plazo para interponer el extraordinario de revisión por aparición de documentos esenciales o por sentencia firme:",
+   "opciones": [
+    "1 mes",
+    "3 meses",
+    "4 años",
+    "1 año"
+   ],
+   "correcta": 1,
+   "explicacion": "Art. 125.2: tres meses desde el conocimiento de los documentos o desde que la sentencia quedó firme."
+  },
+  {
+   "id": "L39-T5-053",
+   "enunciado": "¿Cuál NO es causa del recurso extraordinario de revisión (art. 125.1)?",
+   "opciones": [
+    "Error de hecho que resulte de los documentos del expediente",
+    "Documentos o testimonios declarados falsos por sentencia firme",
+    "Error en la interpretación de una norma jurídica",
+    "Prevaricación o cohecho declarados por sentencia firme"
+   ],
+   "correcta": 2,
+   "explicacion": "Art. 125.1: las causas son tasadas y se refieren a errores de hecho, documentos esenciales, falsedad y conductas punibles."
+  },
+  {
+   "id": "L39-T5-054",
+   "enunciado": "Si pasan 3 meses desde la interposición del extraordinario de revisión sin resolución:",
+   "opciones": [
+    "Se eleva al Consejo de Ministros",
+    "Se entiende estimado",
+    "Caduca",
+    "Se entiende desestimado y queda expedita la vía contencioso-administrativa"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 126.3."
+  },
+  {
+   "id": "L39-T5-055",
+   "enunciado": "El órgano que conoce del recurso extraordinario de revisión debe pronunciarse:",
+   "opciones": [
+    "Solo sobre el fondo",
+    "Solo sobre la procedencia del recurso",
+    "Solo sobre las costas",
+    "Sobre la procedencia y, en su caso, sobre el fondo de la cuestión"
+   ],
+   "correcta": 3,
+   "explicacion": "Art. 126.2."
+  }
+ ]
+}
